@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portal de Juegos y Páginas Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1e1e2f, #2e2e4f);
+      color: #fff;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #111;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .container {
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #222;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+
+    .card h2 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .card p {
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 16px;
+      background: #4caf50;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .card a:hover {
+      background: #43a047;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #111;
+      font-size: 13px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌐 Portal de Juegos y Páginas Web</h1>
+    <p>Entra a otras páginas desde un solo lugar</p>
+  </header>
+
+  <main class="container">
+
+    <div class="card">
+      <h2>Friv</h2>
+      <p>Juegos gratis online</p>
+      <a href="https://www.friv.com" target="_blank">Entrar</a>
+    </div>
+
+    <div class="card">
+      <h2>Poki</h2>
+      <p>Juegos online populares</p>
+      <a href="https://poki.com" target="_blank">Entrar</a>
+    </div>
+
+    <div class="card">
+      <h2>CrazyGames</h2>
+      <p>Juegos modernos en navegador</p>
+      <a href="https://www.crazygames.com" target="_blank">Entrar</a>
+    </div>
+
+    <div class="card">
+      <h2>YouTube Gaming</h2>
+      <p>Videos y streams de juegos</p>
+      <a href="https://www.youtube.com/gaming" target="_blank">Entrar</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Este sitio solo enlaza a páginas públicas de la web</p>
+  </footer>
+
+</body>
+</html>
